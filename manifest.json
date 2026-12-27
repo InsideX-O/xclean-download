@@ -1,8 +1,8 @@
 {
   "app": {
-    "version": "26.12.7",
-    "url": "https://raw.githubusercontent.com/InsideX-O/xclean-download/v26.12.7/XClean.exe",
-    "size": 306176,
-    "sha256": "fbe9f1237758938f00ea8ae91c6a8a05b92fd1e1e123c1680fd965cc1a7aaa5d"
+    "version": "26.12.8",
+    "url": "https://raw.githubusercontent.com/InsideX-O/xclean-download/v26.12.8/XClean.exe",
+    "size": 302080,
+    "sha256": "0f3408b6c8e540a575fdf035bee7efe1acd0152842f273c02ef38624abb70e55"
   }
 }
